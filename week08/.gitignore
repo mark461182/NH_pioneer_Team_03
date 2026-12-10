@@ -1,0 +1,21 @@
+# 인증 정보와 계좌 식별정보가 들어갈 수 있는 파일 — 올리지 않습니다
+config.yaml
+.env
+live_log.csv
+
+# 파이썬
+__pycache__/
+*.pyc
+
+# 프로그램이 이 폴더 바로 아래에 새로 만드는 실행 기록 (제출본은 results/ 에 있음)
+/paper_log_v7.txt
+/paper_daily_v7.csv
+/paper_v7_v3_plan.txt
+/register_v7_result.txt
+/iv_log.txt
+/iv_quotes.csv
+/results_v5/
+
+# 백테스트가 다시 만드는 큰 중간 파일
+/results/v5_backtest/daily.csv
+/results/v6_coveredcall/daily.csv

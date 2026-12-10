@@ -1,0 +1,12 @@
+# NH선물 Open API 설정 템플릿 (값은 비워 둔 채로 저장소에 둡니다)
+# 실제 파일 위치: ~/NHFutures/config/config.yaml  (저장소 밖, 절대 커밋하지 않음)
+paper:                                   # 모의 서버 (이 과제는 모의만 사용)
+  base_url: "https://apidemo.futures.co.kr"
+  overseas:
+    app_key: ""
+    app_secret: ""
+real:                                    # 실전 서버 (이 프로젝트에서는 쓰지 않음, 주문 코드는 paper로 고정)
+  base_url: "https://api.futures.co.kr"
+  overseas:
+    app_key: ""
+    app_secret: ""

@@ -1,0 +1,6 @@
+TaskName            State
+--------            -----
+pioneer_paper_v6 Disabled
+pioneer_paper_v7    Ready
+StartWhenAvailable : True
+WakeToRun          : True
